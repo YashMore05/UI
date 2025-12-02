@@ -135,6 +135,7 @@ button.donate:active {
     cursor: pointer;
     z-index: 1001; /* make sure it’s above everything */
     position: relative;
+    background-color: transparent;
   }
 
   .navbar .dropdown i {
@@ -896,6 +897,7 @@ button.donate:active {
   width: 30px;
   height: 30px;
   filter: invert(1);
+  display: none !important;
 }
 
 /* ===== Responsive ===== */
@@ -1555,4 +1557,7 @@ footer .icon {
 header{
     padding-inline: 80px;
 }
+}
+.dropdown img{
+  display: none;
 }
